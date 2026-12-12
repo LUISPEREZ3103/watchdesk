@@ -16,6 +16,6 @@ Aplicación de escritorio ligera desarrollada en **Python** para registrar, filt
 
 ## Cómo ejecutarlo
 ```bash
-git clone [https://github.com/TU_USUARIO/watchdesk.git](https://github.com/TU_USUARIO/watchdesk.git)
+git clone https://github.com/LUISPEREZ3103/watchdesk.git
 cd watchdesk
 python main.py
